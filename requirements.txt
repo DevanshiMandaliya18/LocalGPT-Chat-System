@@ -1,0 +1,4 @@
+langchain
+Chroma
+ollama
+python-dotenv
