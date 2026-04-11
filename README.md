@@ -64,14 +64,6 @@ User Query
 
 ---
 
-## 📸 Demo
-
-> Add screenshots or demo GIF:
-- Document upload  
-- Chat interface  
-- Response with sources  
-
----
 
 ## ⚡ Performance Highlights
 
