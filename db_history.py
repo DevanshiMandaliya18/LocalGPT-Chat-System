@@ -1,4 +1,4 @@
-import sqlite3
+﻿import sqlite3
 from datetime import datetime, timezone
 
 def init_history_db(db_path: str) -> None:

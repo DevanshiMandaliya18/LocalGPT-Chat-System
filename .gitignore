@@ -1,0 +1,7 @@
+app_users.db
+*.db
+chroma_db/
+temp/
+venv/
+__pycache__/
+*.pyc

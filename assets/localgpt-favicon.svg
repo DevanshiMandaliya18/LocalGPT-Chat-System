@@ -1,0 +1,42 @@
+﻿<!-- <svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="lg-accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#6366f1"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="#0f172a" stroke="#1e293b" stroke-width="2"/>
+  <path d="M20 18v28h14" stroke="#e2e8f0" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <path d="M54 34a10 10 0 1 1 -10 -10" stroke="url(#lg-accent)" stroke-width="6" stroke-linecap="round" fill="none"/>
+  <path d="M54 34H48" stroke="url(#lg-accent)" stroke-width="6" stroke-linecap="round"/>
+</svg> -->
+
+
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="lg-accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#6366f1"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect x="2" y="2" width="60" height="60" rx="14"
+        fill="#0f172a" stroke="#1e293b" stroke-width="2"/>
+
+  <!-- LEFT SHAPE (slightly shifted right) -->
+  <path d="M22 18v28h14"
+        stroke="#e2e8f0" stroke-width="6"
+        stroke-linecap="round" stroke-linejoin="round"
+        fill="none"/>
+
+  <!-- RIGHT ARC (shifted left) -->
+  <path d="M52 34a10 10 0 1 1 -10 -10"
+        stroke="url(#lg-accent)" stroke-width="6"
+        stroke-linecap="round" fill="none"/>
+
+  <!-- CONNECTOR -->
+  <path d="M52 34H46"
+        stroke="url(#lg-accent)" stroke-width="6"
+        stroke-linecap="round"/>
+</svg>
